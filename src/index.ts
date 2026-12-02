@@ -64,7 +64,7 @@ await slack.start(8010);
 await logger.log("info", "Connected to Slack!");
 
 await bsky.login({
-  identifier: "mommy.naomi.party",
+  identifier: "mommy.spellware.dev",
   password:   process.env.BSKY_PASSWORD ?? "",
 });
 await logger.log("info", "Connected to bsky.social!");
