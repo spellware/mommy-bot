@@ -30,7 +30,7 @@ const html = `<!DOCTYPE html>
       <a href="https://discord.com/oauth2/authorize?client_id=1347642447643017289" class="social-button discord-button" style="display: inline-block; background-color: #5865F2; color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; margin: 5px;">
         <i class="fab fa-discord"></i> Add to Discord
       </a>
-      <a href="https://bsky.app/profile/mommy.naomi.party" class="social-button bluesky-button" style="display: inline-block; background-color: #0085FF; color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; margin: 5px;">
+      <a href="https://bsky.app/profile/mommy.spellware.dev" class="social-button bluesky-button" style="display: inline-block; background-color: #0085FF; color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; margin: 5px;">
         <i class="fab fa-bluesky"></i> Follow on Bluesky
       </a>
     </section>
